@@ -110,13 +110,11 @@ export const Body = styled.div`
 //   }
 // `;
 
-
 export const Intro = styled.div`
   position: relative;
   display: flex;
   flex-direction: column;
   width: 100%;
-  height: ${vw(1814)};
   flex-shrink: 0;
   overflow: hidden;
   isolation: isolate;
@@ -192,4 +190,136 @@ export const Lion = styled.div`
     height: ${vw(405)};
     aspect-ratio: 605/403;
   }
+`;
+
+export const Down = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+
+  position: relative;
+  width: 100%;
+  z-index: 3;
+  margin-top: ${vw(554)};
+
+  img {
+    width: 70px;
+    height: 70px;
+  }
+
+  #detail {
+    color: #151515;
+    text-align: center;
+    font-family: "SUITE Variable";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px;
+    letter-spacing: -1px;
+  }
+`;
+
+export const Pt2 = styled.div`
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  box-sizing: border-box;
+  padding: ${vw(240)} ${vw(40)} ${vw(100)} ${vw(100)};
+  margin-top: ${vw(200)};
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+`;
+
+export const Text = styled.div`
+  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: 136px;
+
+  #name {
+    font-family: "SUITE Variable";
+    font-size: 65px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    letter-spacing: -1.95px;
+    background: linear-gradient(99deg, #cd3e5c 0%, #912642 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #detail {
+    color: #151515;
+    font-family: "SUITE Variable";
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px; /* 160% */
+    letter-spacing: -1.25px;
+    width: 765px;
+  }
+`;
+
+export const Photos = styled.div`
+  position: relative;
+  width: ${vw(670)};
+  height: ${vw(600)};
+  flex-shrink: 0;
+`;
+
+export const P1 = styled.div`
+  position: absolute;
+  right: ${vw(200)};
+  top: 0;
+  z-index: 4;
+
+  width: ${vw(450)};
+  height: ${vw(450)};
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: #eba6b9;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  img {
+    width: ${vw(600.616)};
+    height: ${vw(450)};
+    object-fit: cover;
+    transform: translateX(${vw(-100)});
+  }
+`;
+
+export const P2 = styled.div`
+  position: absolute;
+  right: 0;
+  top: ${vw(280)};
+  z-index: 5;
+
+  width: ${vw(315)};
+  height: ${vw(315)};
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: #eba6b9;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  img {
+    width: ${vw(420.698)};
+    height: ${vw(315)};
+    object-fit: cover;
+    transform: translateX(${vw(-40)});
+  }
+`;
+
+export const Tracks = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
 `;
