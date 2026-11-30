@@ -1,58 +1,14 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
+import Nav from "../components/Nav";
+import Footer from "../components/Footer";
 import * as P from "../styles/StyledPeople";
 
 const People = () => {
-  const navigate = useNavigate();
-  const goHome = () => {
-    navigate("/");
-  };
-  const goAbout = () => {
-    navigate("/About");
-  };
-  const goRecruit = () => {
-    navigate("/Recruit");
-  };
-  const goProject = () => {
-    navigate("/Project");
-  };
-  const goPeople = () => {
-    navigate("/People");
-  };
-
   return (
     <P.Container>
       <P.Body>
-        <P.Nav>
-          <P.Home style={{ cursor: "pointer" }} onClick={goHome}>
-            <P.Logo>
-              <img
-                id="logo"
-                src={`${process.env.PUBLIC_URL}/images/Logo.svg`}
-                alt="logo"
-              />
-            </P.Logo>
-            <P.Name>LIKELION DWU</P.Name>
-            <P.ON>14th</P.ON>
-          </P.Home>
-          <P.IGroup>
-            <P.Index style={{ cursor: "pointer" }} onClick={goAbout}>
-              ABOUT
-            </P.Index>
-            <P.Sep />
-            <P.Index style={{ cursor: "pointer" }} onClick={goRecruit}>
-              RECRUIT
-            </P.Index>
-            <P.Sep />
-            <P.Index style={{ cursor: "pointer" }} onClick={goProject}>
-              PROJECT
-            </P.Index>
-            <P.Sep />
-            <P.Index style={{ cursor: "pointer" }} onClick={goPeople}>
-              PEOPLE
-            </P.Index>
-          </P.IGroup>
-        </P.Nav>
+        <Nav />
 
         <P.Title>운영진 소개</P.Title>
         <P.Category>
@@ -75,7 +31,7 @@ const People = () => {
           </P.Grid>
         </P.Class>
       </P.Body>
-      <P.Footer></P.Footer>
+      <Footer />
     </P.Container>
   );
 };
