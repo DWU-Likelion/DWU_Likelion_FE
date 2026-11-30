@@ -226,7 +226,7 @@ export const Pt2 = styled.div`
   z-index: 3;
   width: 100%;
   box-sizing: border-box;
-  padding: ${vw(240)} ${vw(40)} ${vw(100)} ${vw(100)};
+  padding: ${vw(240)} ${vw(160)} ${vw(100)} ${vw(220)};
   margin-top: ${vw(200)};
 
   display: flex;
