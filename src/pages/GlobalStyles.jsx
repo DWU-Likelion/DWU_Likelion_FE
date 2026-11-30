@@ -114,6 +114,15 @@ const GlobalStyle = createGlobalStyle`
     display: flex;
     flex-direction: column;
   }
+    
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
 `;
 
 export default GlobalStyle;

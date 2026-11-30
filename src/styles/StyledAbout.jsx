@@ -5,13 +5,20 @@ export const Container = styled.div`
   margin: 0 auto;
   margin-top: 0px;
   min-height: 100dvh;
-  padding: 0; /* 불필요한 패딩 제거 */
-  box-sizing: border-box; /* 패딩이 width에 포함되도록 설정 */
+  padding: 0;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   background: #fff;
   width: 100%;
-  max-width: 402px;
   flex-shrink: 0;
-  padding-bottom: 200px;
+`;
+
+export const Body = styled.div`
+  width: 100%;
+  height: 100%;
+  padding: 100px 0 200px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 `;
