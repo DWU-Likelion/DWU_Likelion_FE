@@ -26,7 +26,13 @@ const Footer = () => {
       </F.FText>
 
       <F.FIcon>
-        <F.FCircle style={{ cursor: "pointer" }}>
+        <F.FCircle
+          as="a"
+          href="https://pf.kakao.com/_dxeRxon"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ cursor: "pointer" }}
+        >
           <F.Kakao>
             <img
               id="kakao"
@@ -36,7 +42,13 @@ const Footer = () => {
           </F.Kakao>
         </F.FCircle>
 
-        <F.FCircle style={{ cursor: "pointer" }}>
+        <F.FCircle
+          as="a"
+          href="https://www.instagram.com/dongduk_likelion"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ cursor: "pointer" }}
+        >
           <F.Insta>
             <img
               id="insta"

@@ -1,22 +1,34 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
-import { useState, useEffect } from "react";
+import { useEffect } from "react";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import GlobalStyle from "./pages/GlobalStyles";
 import Main from "./pages/Main";
 import People from "./pages/People";
 import Project from "./pages/Project";
 import Recruit from "./pages/Recruit";
-import About from "./pages/About";
+
+// 페이지 이동 시 스크롤 최상단으로 초기화
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+};
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
+
       <Routes>
         <Route path="/" element={<Main />} />
-        <Route path="/People" element={<People />} />
-        <Route path="/Project" element={<Project />} />
-        <Route path="/Recruit" element={<Recruit />} />
-        <Route path="/About" element={<About />} />
+        <Route path="/people" element={<People />} />
+        <Route path="/project" element={<Project />} />
+        <Route path="/recruit" element={<Recruit />} />
       </Routes>
+
       <GlobalStyle />
     </BrowserRouter>
   );

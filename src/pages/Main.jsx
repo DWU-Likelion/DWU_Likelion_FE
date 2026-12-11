@@ -1,8 +1,8 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import * as M from "../styles/StyledMain";
+import Tracks from "../components/Track";
 
 const Main = () => {
   return (
@@ -68,7 +68,56 @@ const Main = () => {
           </M.Pt2>
         </M.Intro>
 
-        <M.Tracks></M.Tracks>
+        <Tracks title="TRACKS" />
+
+        <M.Activities>
+          <M.Title>ACTIVITIES</M.Title>
+          <M.ADet>
+            <M.ACate>
+              <M.AButton style={{cursor: "pointer"}}>
+                <div>OT</div>
+                <div>></div>
+              </M.AButton>
+              <M.AButton style={{cursor: "pointer"}}>
+                <div>정기 세션</div>
+                <div>></div>
+              </M.AButton>
+              <M.AButton style={{cursor: "pointer"}}>
+                <div>MT</div>
+                <div>></div>
+              </M.AButton>
+              <M.AButton style={{cursor: "pointer"}}>
+                <div>아이디어톤</div>
+                <div>></div>
+              </M.AButton>
+              <M.AButton style={{cursor: "pointer"}}>
+                <div>연합 해커톤</div>
+                <div>></div>
+              </M.AButton>
+              <M.AButton style={{cursor: "pointer"}}>
+                <div>중앙 해커톤</div>
+                <div>></div>
+              </M.AButton>
+            </M.ACate>
+            <M.ACard>
+              <M.AImg></M.AImg>
+              <M.AText>
+                <M.ATop>
+                  <div id="title">동덕 멋사 OT</div>
+                  <div id="month">3월</div>
+                </M.ATop>
+                <M.ABottom>각 파트의 역할에 대해 배우고, 기초 단계부터 학습하기 위해 파트별로 주 1-2회 정기 세션을 진행합니다. </M.ABottom>
+              </M.AText>
+            </M.ACard>
+          </M.ADet>
+        </M.Activities>
+
+        <M.Projects>
+          <M.Title>PROJECTS</M.Title>
+          <M.PCards>
+            <M.Proj style={{cursor: "pointer"}}></M.Proj>
+          </M.PCards>
+        </M.Projects>
       </M.Body>
       <Footer />
     </M.Container>
