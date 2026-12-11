@@ -1,0 +1,26 @@
+<svg width="50" height="48" viewBox="0 0 50 48" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_108_2474)">
+<use xlink:href="#stroke0_108_2474" fill="url(#paint0_linear_108_2474)"/>
+<mask id="stroke1_108_2474" fill="white">
+<use xlink:href="#stroke0_108_2474"/>
+</mask>
+<path d="M24.9287 10C27.9901 10.0001 30.618 11.9168 31.7549 14.6533C31.9993 14.6287 32.2473 14.6162 32.498 14.6162C36.6389 14.6162 39.9959 18.0586 39.9961 22.3057C39.9961 24.638 38.9813 26.7254 37.3828 28.1357C37.5268 28.733 37.6045 29.3576 37.6045 30.001C37.6045 34.2454 34.2791 37.6865 30.1768 37.6865C28.1553 37.6865 26.3237 36.8495 24.9844 35.4941C23.6327 36.8485 21.7859 37.6855 19.7471 37.6855C15.6062 37.6854 12.249 34.2422 12.249 29.9951C12.249 29.317 12.3354 28.6596 12.4961 28.0332C10.9646 26.6252 10 24.5812 10 22.3057C10.0002 18.0586 13.3571 14.6162 17.498 14.6162C17.7026 14.6162 17.9051 14.6261 18.1055 14.6426C19.2447 11.9115 21.8711 10 24.9287 10Z" stroke-width="2" stroke="#DE869E" stroke-opacity="0.5" mask="url(#stroke1_108_2474)"/>
+</g>
+<defs>
+<filter id="filter0_d_108_2474" x="0" y="0" width="49.9961" height="47.6865" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.870588 0 0 0 0 0.52549 0 0 0 0 0.619608 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_108_2474"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_108_2474" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_108_2474" x1="18.3049" y1="15.9986" x2="33.5323" y2="35.377" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#FDFDFD"/>
+</linearGradient>
+<path id="stroke0_108_2474" d="M24.9287 10C27.9901 10.0001 30.618 11.9168 31.7549 14.6533C31.9993 14.6287 32.2473 14.6162 32.498 14.6162C36.6389 14.6162 39.9959 18.0586 39.9961 22.3057C39.9961 24.638 38.9813 26.7254 37.3828 28.1357C37.5268 28.733 37.6045 29.3576 37.6045 30.001C37.6045 34.2454 34.2791 37.6865 30.1768 37.6865C28.1553 37.6865 26.3237 36.8495 24.9844 35.4941C23.6327 36.8485 21.7859 37.6855 19.7471 37.6855C15.6062 37.6854 12.249 34.2422 12.249 29.9951C12.249 29.317 12.3354 28.6596 12.4961 28.0332C10.9646 26.6252 10 24.5812 10 22.3057C10.0002 18.0586 13.3571 14.6162 17.498 14.6162C17.7026 14.6162 17.9051 14.6261 18.1055 14.6426C19.2447 11.9115 21.8711 10 24.9287 10Z"/>
+</defs>
+</svg>

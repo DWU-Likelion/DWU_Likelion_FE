@@ -70,7 +70,10 @@ export const IGroup = styled.div`
 `;
 
 export const Index = styled.div`
-  color: #151515;
+  color: ${({ $isActive }) => ($isActive ? "#CD3E5C" : "#151515")};
+
+  cursor: pointer;
+  transition: color 0.2s ease;
   font-family: "neurimbo Gothic";
   font-size: 25px;
   font-style: normal;

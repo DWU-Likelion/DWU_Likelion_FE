@@ -72,15 +72,22 @@ const GlobalStyle = createGlobalStyle`
     font-display: swap;
   }
 
-    @font-face {
+  @font-face {
   font-family: 'neurimbo Gothic';
   src: url('/fonts/neurimboGothicRegular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
+  @font-face {
+  font-family: 'SUITE Variable';
+  src: url('/fonts/SUITE-Variable.TTF') format('truetype');
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
 
-  * {
+    * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -94,35 +101,34 @@ const GlobalStyle = createGlobalStyle`
     font-weight: 400;
   }
 
-  body {
-    background-color: #f0f0f0;
-    overflow-x: hidden;
+  html {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: clip;
+    scroll-behavior: auto;
+    scrollbar-width: none;
   }
 
-  html, body {
+  body {
     width: 100%;
-    height: 100%;
+    min-height: 100vh;
     margin: 0;
     padding: 0;
-    overflow-x: hidden;
+    background-color: #f0f0f0;
+    zoom: 0.9;
   }
 
   #root {
     width: 100%;
+    min-height: 100vh;
     margin: 0 auto;
-    height: 100%;
     display: flex;
     flex-direction: column;
   }
-    
-::-webkit-scrollbar {
-  display: none;
-}
 
-/* Firefox */
-html {
-  scrollbar-width: none;
-}
+  ::-webkit-scrollbar {
+    display: none;
+  }
 `;
 
 export default GlobalStyle;

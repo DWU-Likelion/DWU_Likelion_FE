@@ -226,7 +226,7 @@ export const Pt2 = styled.div`
   z-index: 3;
   width: 100%;
   box-sizing: border-box;
-  padding: ${vw(240)} ${vw(40)} ${vw(100)} ${vw(100)};
+  padding: ${vw(240)} ${vw(160)} ${vw(100)} ${vw(220)};
   margin-top: ${vw(200)};
 
   display: flex;
@@ -317,9 +317,145 @@ export const P2 = styled.div`
   }
 `;
 
-export const Tracks = styled.div`
+export const Title = styled.div`
+  color: #cd3e5c;
+  text-align: center;
+  font-family: "neurimbo Gothic";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+`;
+
+export const Activities = styled.div`
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  margin-bottom: 300px;
+`;
+
+export const ADet = styled.div`
+  display: flex;
+  flex-direction: row;
+  gap: 120px;
+  jsutify-content: start;
+`;
+
+export const ACate = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+`;
+
+export const AButton = styled.div`
+  display: flex;
+  width: 180px;
+  padding: 10px 20px 10px 30px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-radius: 50px;
+  border: 1.5px solid #cd3e5c;
+
+  div {
+    color: #cd3e5c;
+    text-align: center;
+    font-family: "SUITE Variable";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+`;
+
+export const ACard = styled.div`
+  width: 690px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: start;
+`;
+
+export const AImg = styled.div`
+  width: 690px;
+  height: 400px;
+  aspect-ratio: 69/40;
+  border-radius: 30px;
+  background: url(<path-to-image>) lightgray -76.901px -149.406px / 111.165%
+    143.671% no-repeat;
+`;
+
+export const AText = styled.div`
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: start;
+`;
+
+export const ATop = styled.div`
+  gap: 19px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  #title {
+    color: #151515;
+    font-family: "SUITE Variable";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+
+  #month {
+    display: inline-flex;
+    padding: 5px 15px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    border: 1px solid #cd3e5c;
+    color: #cd3e5c;
+    text-align: center;
+    font-family: "SUITE Variable";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+`;
+
+export const ABottom = styled.div`
+  color: #151515;
+  font-family: "SUITE Variable";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  text-align: left;
+`;
+
+export const Projects = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 30px;
+  width: 100%;
+  margin-bottom: 100px;
+`;
+
+export const PCards = styled.div`
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 30px;
+  margin-top: 100px;
+`;
+
+export const Proj = styled.div`
+  width: 700px;
+  height: 393px;
+  flex-shrink: 0;
+  aspect-ratio: 57/32;
+  background: rgba(235, 166, 185, 0.8);
 `;

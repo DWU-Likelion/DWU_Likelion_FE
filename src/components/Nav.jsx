@@ -1,29 +1,27 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom";
 import * as N from "../styles/StyledNav";
 
 const Nav = () => {
   const navigate = useNavigate();
+  const location = useLocation();
 
   const goHome = () => {
     navigate("/");
   };
-  const goAbout = () => {
-    navigate("/About");
-  };
   const goRecruit = () => {
-    navigate("/Recruit");
+    navigate("/recruit");
   };
   const goProject = () => {
-    navigate("/Project");
+    navigate("/project");
   };
   const goPeople = () => {
-    navigate("/People");
+    navigate("/people");
   };
 
   return (
     <N.Nav>
-      <N.Home style={{ cursor: "pointer" }} onClick={goHome}>
+      <N.Home>
         <N.Logo>
           <img
             id="logo"
@@ -36,19 +34,31 @@ const Nav = () => {
       </N.Home>
 
       <N.IGroup>
-        <N.Index style={{ cursor: "pointer" }} onClick={goAbout}>
+        <N.Index $isActive={location.pathname === "/"} onClick={goHome}>
           ABOUT
         </N.Index>
+
         <N.Sep />
-        <N.Index style={{ cursor: "pointer" }} onClick={goRecruit}>
+
+        <N.Index
+          $isActive={location.pathname === "/recruit"}
+          onClick={goRecruit}
+        >
           RECRUIT
         </N.Index>
+
         <N.Sep />
-        <N.Index style={{ cursor: "pointer" }} onClick={goProject}>
+
+        <N.Index
+          $isActive={location.pathname === "/project"}
+          onClick={goProject}
+        >
           PROJECT
         </N.Index>
+
         <N.Sep />
-        <N.Index style={{ cursor: "pointer" }} onClick={goPeople}>
+
+        <N.Index $isActive={location.pathname === "/people"} onClick={goPeople}>
           PEOPLE
         </N.Index>
       </N.IGroup>
