@@ -328,7 +328,7 @@ export const CTab = styled.button`
 `;
 
 export const CList = styled.div`
-  width: 700px;
+  width: 850px;
   max-width: 100%;
   display: flex;
   flex-direction: column;
@@ -405,6 +405,26 @@ export const FItem = styled.div`
   width: 100%;
   box-sizing: border-box;
   gap: 0;
+
+  position: relative;
+  isolation: isolate;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background: linear-gradient(
+      180deg,
+      rgba(252, 208, 220, 0.5) 0%,
+      rgba(252, 208, 220, 0) 100%
+    );
+
+    opacity: ${({ $isOpen }) => ($isOpen ? 1 : 0)};
+    transition: opacity 0.3s ease;
+  }
 `;
 
 export const Q = styled.div`
@@ -453,13 +473,14 @@ export const Answer = styled.div`
   line-height: normal;
   text-align: start;
   letter-spacing: -0.6px;
+
   display: flex;
-  padding: 0 20px;
+  padding: 20px;
   align-items: start;
   gap: 10px;
   align-self: stretch;
   width: 100%;
-  margin-top: 20px;
+  box-sizing: border-box;
 `;
 
 export const Hr = styled.div`

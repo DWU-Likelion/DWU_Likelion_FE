@@ -24,22 +24,31 @@ export const Title = styled.div`
 
 export const Comp = styled.div`
   margin-top: 80px;
+  display: flex;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
-  display: flex;
-  gap: 30px;
-  flex-direction: row;
+  gap: 50px;
+
+  width: 1160px;
+  max-width: 100%;
 `;
 
 export const TCard = styled.div`
-  width: 300px;
+  flex: ${({ $active }) => ($active ? 2.4 : 1)};
+  min-width: 0;
   height: 420px;
+  box-sizing: border-box;
+
   border-radius: 100px;
   background: rgba(235, 166, 185, 0.5);
-  padding: 50px;
+  padding: 50px 40px;
 
   position: relative;
   overflow: hidden;
+  cursor: pointer;
+
+  transition: flex 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
 `;
 
 export const TText = styled.div`
@@ -47,27 +56,59 @@ export const TText = styled.div`
   display: flex;
   flex-direction: column;
   gap: 10px;
-  align-items: start;
+  align-items: flex-start;
+
+  position: relative;
+  z-index: 1;
 
   #title {
-    color: #fff;
+    color: ${({ $active }) => ($active ? "#cd3e5c" : "#fff")};
     font-family: "neurimbo Gothic";
     font-size: 30px;
-    font-style: normal;
     font-weight: 400;
-    line-height: 30px; /* 100% */
+    line-height: 30px;
     letter-spacing: -1.5px;
+
+    transition: color 0.3s ease;
   }
 
   #detail {
+    align-self: stretch;
     color: #777;
     font-family: "SUITE Variable";
     font-size: 18px;
-    font-style: normal;
     font-weight: 400;
-    line-height: 40px; /* 222.222% */
+    line-height: 40px;
     letter-spacing: -0.54px;
   }
+`;
+
+export const Description = styled.div`
+  position: absolute;
+  left: 40px;
+  bottom: 65px;
+  width: 52%;
+  z-index: 1;
+
+  color: #fff;
+  font-family: "SUITE Variable";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+
+  opacity: ${({ $active }) => ($active ? 1 : 0)};
+
+  transform: ${({ $active }) =>
+    $active ? "translateY(0)" : "translateY(10px)"};
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.3s ease;
+
+  transition-delay: ${({ $active }) => ($active ? "0.25s" : "0s")};
+
+  pointer-events: none;
 `;
 
 export const TImg = styled.div`
