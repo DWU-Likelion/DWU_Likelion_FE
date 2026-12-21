@@ -1,9 +1,12 @@
-import React from "react";
+import React, { useState } from "react";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
+import Modal from "./Modal";
 import * as P from "../styles/StyledProject";
 
 const Project = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   return (
     <P.Container>
       <P.Body>
@@ -18,7 +21,10 @@ const Project = () => {
         </P.Category>
 
         <P.Grid>
-          <P.Card style={{ cursor: "pointer" }}>
+          <P.Card
+            style={{ cursor: "pointer" }}
+            onClick={() => setIsModalOpen(true)}
+          >
             <P.Thumb></P.Thumb>
             <P.Info>
               <P.Name>HERIZON</P.Name>
@@ -43,6 +49,7 @@ const Project = () => {
         </P.Page>
       </P.Body>
       <Footer />
+      {isModalOpen && <Modal onClose={() => setIsModalOpen(false)} />}
     </P.Container>
   );
 };

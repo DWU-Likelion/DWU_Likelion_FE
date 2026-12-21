@@ -6,6 +6,7 @@ import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import * as R from "../styles/StyledRecruit";
 import Tracks from "../components/Track";
+import Value from "../components/Value";
 
 const Recruit = () => {
   const [openId, setOpenId] = useState(null);
@@ -115,7 +116,7 @@ const Recruit = () => {
         </R.Target>
 
         <R.Value>
-          <R.Title>핵심 가치</R.Title>
+          <Value title="핵심 가치"/>
         </R.Value>
 
         <Tracks title="모집 트랙" />
