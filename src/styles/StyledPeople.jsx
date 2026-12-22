@@ -50,15 +50,21 @@ export const CItem = styled.div`
   align-items: center;
   gap: 10px;
   border-radius: 10px;
-  border: 1px solid rgba(205, 62, 92, 0.6);
-  background: #fff;
-  color: #cd3e5c;
+  border: 1px solid
+    ${({ $active }) => ($active ? "#CD3E5C" : "rgba(205, 62, 92, 0.6)")};
+  background: ${({ $active }) => ($active ? "#CD3E5C" : "#FFF")};
+  color: ${({ $active }) => ($active ? "#FFF" : "#CD3E5C")};
   text-align: center;
   font-family: Pretendard;
   font-size: 20px;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
 `;
 
 export const Class = styled.div`
