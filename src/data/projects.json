@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "teamName": "막내팀",
+    "serviceName": "투바이(To Buy)",
+    "members": ["권지민", "노소은", "박주희", "방혜진", "오승연", "주현정"],
+    "generation": 11,
+    "eventName": "11기 중앙해커톤",
+    "description": "체험형 이커머스 교육 서비스 / 나이로 인해 이커머스에서 생기는 디지털 격차를 해소하기 위한 목적의 서비스",
+    "award": "X"
+  },
+  {
+    "id": 2,
+    "teamName": "동덕여자대학교 11기 멋쟁이사자처럼",
+    "serviceName": "2023 동덕여자대학교 대동제 홈페이지",
+    "members": ["11기 아기사자 전원"],
+    "generation": 11,
+    "eventName": "2023 동덕여자대학교 대동제",
+    "description": "축제운영위원회 협업 / 축제 타임테이블, 부스맵, 솜톡, 단과대항전, 축제소개 정보 제공 서비스",
+    "award": "X"
+  },
+  {
+    "id": 3,
+    "teamName": "세렝게티",
+    "serviceName": "현대인을 위한 쉼 추천 서비스 休",
+    "members": [
+      "노소은",
+      "박소정",
+      "박주희",
+      "방혜진",
+      "오승연",
+      "이채연",
+      "장우림",
+      "주현정",
+      "홍성주"
+    ],
+    "generation": 12,
+    "eventName": "2024 교내 창업아이디어공모전",
+    "description": "갓생, 일, 자기계발로 바쁜 현대 사회를 사는 현대인들에게 진정한 쉼을 위한 쉼 활동을 추천하는 서비스",
+    "award": "O"
+  },
+  {
+    "id": 4,
+    "teamName": "우리사이",
+    "serviceName": "TIEME (타이미)",
+    "members": ["송예림", "윤수인", "윤수진", "임수연", "허민영"],
+    "generation": 12,
+    "eventName": "아이디어톤",
+    "description": "성인 ADHD 패턴에 맞춰 AI 음성 인식으로 계획 수립과 실천을 도와주는 개인형 플래너",
+    "award": "X"
+  },
+  {
+    "id": 5,
+    "teamName": "우리사이",
+    "serviceName": "토닥토닥",
+    "members": ["송예림", "윤수인", "윤수진", "임수연", "허민영"],
+    "generation": 12,
+    "eventName": "중앙해커톤",
+    "description": "그리운 대상을 투영한 기억 나무와의 대화를 통해 치유하는 온라인 추모 커뮤니티",
+    "award": "X"
+  },
+  {
+    "id": 6,
+    "teamName": "맞춤",
+    "serviceName": "맞춤",
+    "members": ["정예원", "선지오", "조민영", "이가연", "최유연"],
+    "generation": 12,
+    "eventName": "중앙해커톤/아이디어톤 (동일 서비스 참여)",
+    "description": "건강 관리를 위한 이용자 맞춤형 영양 정보 비교 분석 서비스",
+    "award": "X"
+  },
+  {
+    "id": 7,
+    "teamName": "핫식스",
+    "serviceName": "플란",
+    "members": [
+      "정예원(동덕여대)",
+      "김민주(동덕여대)",
+      "도유성",
+      "이가영",
+      "이홍규",
+      "현지우"
+    ],
+    "generation": 12,
+    "eventName": "간지톤",
+    "description": "개인 일정이 반영되는 가족 일정 관리 서비스",
+    "award": "X"
+  },
+  {
+    "id": 8,
+    "teamName": "효녀손",
+    "serviceName": "아고(AGO)",
+    "members": ["김민주", "김하희", "전지영", "정세윤", "하성언"],
+    "generation": 12,
+    "eventName": "아이디어톤",
+    "description": "5060 세대를 위한 웰니스 클래스 제공 서비스",
+    "award": "X"
+  },
+  {
+    "id": 9,
+    "teamName": "효녀손",
+    "serviceName": "안심나잇",
+    "members": ["김민주", "김하희", "전지영", "정세윤", "하성언"],
+    "generation": 12,
+    "eventName": "토이 프로젝트",
+    "description": "정보를 찾기 어렵고, 돌봄이 외로운 치매 가족들을 위한 서비스",
+    "award": "X"
+  },
+  {
+    "id": 10,
+    "teamName": "효녀손",
+    "serviceName": "별편지",
+    "members": ["김민주", "김하희", "전지영", "정세윤", "하성언"],
+    "generation": 12,
+    "eventName": "중앙해커톤",
+    "description": "반려동물을 잃은 사람들의 심리적 지원을 위한 서비스",
+    "award": "X"
+  },
+  {
+    "id": 11,
+    "teamName": "14팀",
+    "serviceName": "오늘의 시",
+    "members": ["고희주", "김하희", "민서현", "유하은", "조수빈", "조희주"],
+    "generation": 12,
+    "eventName": "여기톤",
+    "description": "mz세대가 낯설어 하는 한자어를, 시를 통해 학습할 수 있는 웹 서비스",
+    "award": "X"
+  },
+  {
+    "id": 12,
+    "teamName": "초코파이",
+    "serviceName": "고파밍",
+    "members": ["강서희", "고준서", "김하희", "이정아", "이주은"],
+    "generation": 12,
+    "eventName": "간지톤",
+    "description": "도파민 자극을 활용한 지역상생 어플리케이션",
+    "award": "O"
+  },
+  {
+    "id": 13,
+    "teamName": "베라",
+    "serviceName": "자리잇솜",
+    "members": ["신희진", "박슬기", "이정음", "임하연", "고소영"],
+    "generation": 13,
+    "eventName": "토이프로젝트 및 중앙해커톤",
+    "description": "AI 기반 대학가 음식점·카페 혼잡도 예측 및 추천 서비스",
+    "award": "X"
+  },
+  {
+    "id": 14,
+    "teamName": "베라",
+    "serviceName": "OOTP(OOTD:AY)",
+    "members": ["신희진", "박슬기", "이정음", "임하연", "고소영"],
+    "generation": 13,
+    "eventName": "아이디어톤",
+    "description": "AI 기반 날씨 및 개인 특성 맞춤형 코디 추천 서비스",
+    "award": "X"
+  },
+  {
+    "id": 15,
+    "teamName": "21팀",
+    "serviceName": "피포미",
+    "members": ["성혜린", "이승언", "김시원", "허윤아", "백수진"],
+    "generation": 13,
+    "eventName": "HERETHON 여기톤",
+    "description": "여성을 위한, 월경 주기별 맞춤 운동 루틴 추천 서비스",
+    "award": "X"
+  },
+  {
+    "id": 16,
+    "teamName": "팀민식",
+    "serviceName": "탐클",
+    "members": ["송이림", "박민지", "이승언", "김민기", "가유빈"],
+    "generation": 13,
+    "eventName": "토이프로젝트",
+    "description": "클라이밍 성향 테스트 기반의 클라이밍 입문 가이드",
+    "award": "X"
+  },
+  {
+    "id": 17,
+    "teamName": "Eiiii",
+    "serviceName": "핀니(Pinny)",
+    "members": ["유효민", "신채영", "김소망", "고예진", "전수연"],
+    "generation": 13,
+    "eventName": "아이디어톤",
+    "description": "자금 관리에 어려움을 겪는 2030 세대를 위한 AI 기반 소비 패턴 분석 및 소비 습관 개선 플랫폼, 핀니(Pinny)",
+    "award": "X"
+  },
+  {
+    "id": 18,
+    "teamName": "Eiiii",
+    "serviceName": "모락모락",
+    "members": ["유효민", "신채영", "김소망", "고예진", "전수연"],
+    "generation": 13,
+    "eventName": "중앙해커톤",
+    "description": "지역 주민의 문화생활 활성화를 위한 AI 기반 맞춤형 문화행사 추천 및 지역 문화정보 통합 플랫폼, 모락모락",
+    "award": "X"
+  },
+  {
+    "id": 19,
+    "teamName": "그라운드K 1팀",
+    "serviceName": "블렌디시",
+    "members": ["나윤주", "이경훈", "김하희", "최윤영", "안준영", "이범진"],
+    "generation": 13,
+    "eventName": "트렌디톤",
+    "description": "다문화 사회 속 음식으로 연결되고 융합되는 경험을 제공하는 서비스",
+    "award": "O"
+  },
+  {
+    "id": 20,
+    "teamName": "기후감수성 1팀",
+    "serviceName": "멍로깅",
+    "members": [
+      "노진경",
+      "윤윤아",
+      "유다현",
+      "조정인",
+      "김예일",
+      "정지유",
+      "조규림"
+    ],
+    "generation": 13,
+    "eventName": "트렌디톤",
+    "description": "반려견과의 산책을 통해 일상 속 환경 보호와 지역사회 변화를 이끄는 서비스",
+    "award": "O"
+  }
+]
