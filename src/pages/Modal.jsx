@@ -5,7 +5,6 @@ const Modal = ({ project, projects, onChangeProject, onClose }) => {
   const [currentImage, setCurrentImage] = useState(1);
 
   const totalImages = project.imageCount;
-  const imageFormat = project.imageFormat || "jpg";
 
   const publicUrl = process.env.PUBLIC_URL || "";
 
