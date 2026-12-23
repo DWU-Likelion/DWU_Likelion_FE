@@ -1,4 +1,4 @@
-import { styled } from "styled-components";
+import { styled, keyframes } from "styled-components";
 
 const BASE_WIDTH = 1440;
 
@@ -26,89 +26,6 @@ export const Body = styled.div`
   flex-direction: column;
   align-items: center;
 `;
-
-// export const Intro = styled.div`
-//   position: relative;
-//   display: flex;
-//   flex-direction: column;
-//   width: 100%;
-//   height: 1814px;
-//   flex-shrink: 0;
-//   overflow: hidden;
-//   isolation: isolate;
-// `;
-
-// export const C1 = styled.div`
-//   position: absolute;
-//   top: 140px;
-//   right: 0;
-
-//   width: 634.837px;
-//   height: 634.837px;
-//   border-radius: 634.837px;
-//   background: radial-gradient(50% 50% at 50% 50%, #eba6b9 0%, #fff 100%);
-//   filter: blur(48.83363723754883px);
-//   z-index: 1;
-// `;
-
-// export const C2 = styled.div`
-//   position: absolute;
-//   top: 724px;
-
-//   width: 1045.777px;
-//   height: 1045.777px;
-//   border-radius: 1045.777px;
-//   background: radial-gradient(50% 50% at 50% 50%, #eba6b9 0%, #fff 100%);
-//   filter: blur(48.83363723754883px);
-//   z-index: 1;
-// `;
-
-// export const Ment1 = styled.div`
-//   position: absolute;
-//   top: 186px;
-//   left: -20px;
-
-//   color: #3a3a3a;
-//   font-family: "neurimbo Gothic";
-//   font-size: 150px;
-//   font-style: normal;
-//   font-weight: 400;
-//   line-height: normal;
-//   z-index: 2;
-// `;
-
-// export const Ment2 = styled.div`
-//   position: absolute;
-//   top: 334px;
-//   right: -20px;
-
-//   color: #3a3a3a;
-//   font-family: "neurimbo Gothic";
-//   font-size: 150px;
-//   font-style: normal;
-//   font-weight: 400;
-//   line-height: normal;
-//   z-index: 2;
-// `;
-
-// export const Lion = styled.div`
-//   position: absolute;
-//   top: 300px;
-//   left: 50%;
-//   transform: translate(-50%, -50%);
-
-//   z-index: 3;
-//   width: 100%;
-//   align-items: center;
-//   justify-content: center;
-//   display: flex;
-
-//   img {
-//     width: 608px;
-//     height: 405px;
-//     aspect-ratio: 605/403;
-//   }
-// `;
 
 export const Intro = styled.div`
   position: relative;
@@ -339,13 +256,14 @@ export const ADet = styled.div`
   display: flex;
   flex-direction: row;
   gap: 120px;
-  jsutify-content: start;
+  justify-content: start;
+  align-items: flex-start;
 `;
 
 export const ACate = styled.div`
   display: flex;
   flex-direction: column;
-  gap: 45px;
+  gap: 30px;
 `;
 
 export const AButton = styled.div`
@@ -354,18 +272,35 @@ export const AButton = styled.div`
   padding: 10px 20px 10px 30px;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
   border-radius: 50px;
   border: 1.5px solid #cd3e5c;
 
+  background: ${({ $active }) => ($active ? "#CD3E5C" : "#FFFFFF")};
+
+  cursor: pointer;
+  transition: background 0.25s ease;
+
   div {
-    color: #cd3e5c;
+    color: ${({ $active }) => ($active ? "#FFFFFF" : "#CD3E5C")};
     text-align: center;
     font-family: "SUITE Variable";
     font-size: 22px;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
+    transition: color 0.25s ease;
+  }
+`;
+
+const activityFadeIn = keyframes`
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 `;
 
@@ -375,15 +310,30 @@ export const ACard = styled.div`
   flex-direction: column;
   gap: 25px;
   align-items: start;
+
+  animation: ${activityFadeIn} 0.35s ease-out;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 `;
 
 export const AImg = styled.div`
   width: 690px;
-  height: 400px;
+  height: 415px;
   aspect-ratio: 69/40;
   border-radius: 30px;
-  background: url(<path-to-image>) lightgray -76.901px -149.406px / 111.165%
-    143.671% no-repeat;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: lightgray;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
 `;
 
 export const AText = styled.div`
@@ -434,6 +384,20 @@ export const ABottom = styled.div`
   font-weight: 300;
   line-height: normal;
   text-align: left;
+
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+`;
+
+const projectSlide = keyframes`
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
 `;
 
 export const Projects = styled.div`
@@ -448,8 +412,24 @@ export const PCards = styled.div`
   display: flex;
   width: 100%;
   align-items: center;
-  gap: 30px;
   margin-top: 100px;
+  overflow: hidden;
+`;
+
+export const PTrack = styled.div`
+  display: flex;
+  align-items: center;
+  width: max-content;
+  flex-shrink: 0;
+  gap: 30px;
+  padding-right: 30px;
+  box-sizing: content-box;
+
+  animation: ${projectSlide} 30s linear infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 `;
 
 export const Proj = styled.div`
@@ -458,4 +438,27 @@ export const Proj = styled.div`
   flex-shrink: 0;
   aspect-ratio: 57/32;
   background: rgba(235, 166, 185, 0.8);
+  overflow: hidden;
+  cursor: default;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+`;
+
+export const PBut = styled.div`
+  margin-top: 70px;
+  color: #151515;
+  text-align: right;
+  font-family: "SUITE Variable";
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  align-self: flex-end;
+  cursor: pointer;
+  margin-right: 60px;
 `;

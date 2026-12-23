@@ -412,7 +412,7 @@ export const FItem = styled.div`
   &::before {
     content: "";
     position: absolute;
-    inset: 0;
+    inset: -20px 0 0 0;
     z-index: -1;
     pointer-events: none;
 
@@ -424,6 +424,10 @@ export const FItem = styled.div`
 
     opacity: ${({ $isOpen }) => ($isOpen ? 1 : 0)};
     transition: opacity 0.3s ease;
+  }
+
+  &:first-child::before {
+    top: 0;
   }
 `;
 

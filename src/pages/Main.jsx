@@ -1,10 +1,43 @@
-import React from "react";
+import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import activities from "../data/activities.json";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
 import * as M from "../styles/StyledMain";
 import Tracks from "../components/Track";
+import projects from "../data/projects.json";
 
 const Main = () => {
+  const [selectedActivity, setSelectedActivity] = useState(1);
+
+  const currentActivity = activities.find(
+    (activity) => activity.id === selectedActivity,
+  );
+
+  const activityLabels = {
+    1: "OT",
+    2: "정기 세션",
+    3: "연합 세션",
+    4: "MT",
+    5: "아이디어톤",
+    6: "연합 해커톤",
+    7: "중앙 해커톤",
+  };
+
+  const featuredIds = [3, 12, 15, 19, 20];
+
+  const featuredProjects = featuredIds
+    .map((id) => projects.find((project) => project.id === id))
+    .filter(Boolean);
+
+  const slideProjects = [...featuredProjects, ...featuredProjects];
+
+  const navigate = useNavigate();
+
+  const goProject = () => {
+    navigate("/project");
+  };
+
   return (
     <M.Container>
       <M.Body>
@@ -72,51 +105,73 @@ const Main = () => {
 
         <M.Activities>
           <M.Title>ACTIVITIES</M.Title>
+
           <M.ADet>
             <M.ACate>
-              <M.AButton style={{cursor: "pointer"}}>
-                <div>OT</div>
-                <div>></div>
-              </M.AButton>
-              <M.AButton style={{cursor: "pointer"}}>
-                <div>정기 세션</div>
-                <div>></div>
-              </M.AButton>
-              <M.AButton style={{cursor: "pointer"}}>
-                <div>MT</div>
-                <div>></div>
-              </M.AButton>
-              <M.AButton style={{cursor: "pointer"}}>
-                <div>아이디어톤</div>
-                <div>></div>
-              </M.AButton>
-              <M.AButton style={{cursor: "pointer"}}>
-                <div>연합 해커톤</div>
-                <div>></div>
-              </M.AButton>
-              <M.AButton style={{cursor: "pointer"}}>
-                <div>중앙 해커톤</div>
-                <div>></div>
-              </M.AButton>
+              {activities.map((activity) => (
+                <M.AButton
+                  key={activity.id}
+                  $active={selectedActivity === activity.id}
+                  onClick={() => setSelectedActivity(activity.id)}
+                >
+                  <div>{activityLabels[activity.id]}</div>
+                  <div>{">"}</div>
+                </M.AButton>
+              ))}
             </M.ACate>
-            <M.ACard>
-              <M.AImg></M.AImg>
-              <M.AText>
-                <M.ATop>
-                  <div id="title">동덕 멋사 OT</div>
-                  <div id="month">3월</div>
-                </M.ATop>
-                <M.ABottom>각 파트의 역할에 대해 배우고, 기초 단계부터 학습하기 위해 파트별로 주 1-2회 정기 세션을 진행합니다. </M.ABottom>
-              </M.AText>
-            </M.ACard>
+
+            {currentActivity && (
+              <M.ACard key={currentActivity.id}>
+                <M.AImg>
+                  <img
+                    src={`${process.env.PUBLIC_URL}/images/act${currentActivity.id}.jpg`}
+                    alt={currentActivity.activityName}
+                  />
+                </M.AImg>
+
+                <M.AText>
+                  <M.ATop>
+                    <div id="title">{currentActivity.activityName}</div>
+
+                    <div id="month">{currentActivity.date}</div>
+                  </M.ATop>
+
+                  <M.ABottom>{currentActivity.detail}</M.ABottom>
+                </M.AText>
+              </M.ACard>
+            )}
           </M.ADet>
         </M.Activities>
 
         <M.Projects>
           <M.Title>PROJECTS</M.Title>
+
           <M.PCards>
-            <M.Proj style={{cursor: "pointer"}}></M.Proj>
+            <M.PTrack>
+              {slideProjects.map((project, index) => (
+                <M.Proj key={`${project.id}-${index}`}>
+                  <img
+                    src={`${process.env.PUBLIC_URL}/projects/${project.id}/${project.id}_1.${project.imageFormat || "jpg"}`}
+                    alt={project.serviceName}
+                    onError={(e) => {
+                      const img = e.currentTarget;
+
+                      if (!img.dataset.fallback) {
+                        img.dataset.fallback = "true";
+
+                        const fallbackFormat = img.src.endsWith(".png")
+                          ? "jpg"
+                          : "png";
+
+                        img.src = `${process.env.PUBLIC_URL}/projects/${project.id}/${project.id}_1.${fallbackFormat}`;
+                      }
+                    }}
+                  />
+                </M.Proj>
+              ))}
+            </M.PTrack>
           </M.PCards>
+          <M.PBut onClick={goProject}>프로젝트 전체 보기 ></M.PBut>
         </M.Projects>
       </M.Body>
       <Footer />

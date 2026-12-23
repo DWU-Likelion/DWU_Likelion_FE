@@ -42,6 +42,12 @@ export const Photo = styled.div`
   align-self: stretch;
   width: 819px;
 
+  & > img {
+    display: block;
+    width: 100%;
+    object-fit: contain;
+  }
+
   img {
     height: 460.688px;
     align-self: stretch;
@@ -138,8 +144,33 @@ export const Tag = styled.div`
   display: flex;
   flex-direction: row;
   gap: 10px;
-  justify-content: flex-start;
   align-items: center;
+  flex-wrap: wrap;
+
+  #tag {
+    display: flex;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 30px;
+    border: 1px solid rgba(205, 62, 92, 0.6);
+    background: #fff;
+    color: #cd3e5c;
+    text-align: center;
+    font-family: Pretendard;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    white-space: nowrap;
+    flex-shrink: 0;
+
+    &.award {
+      background: #cd3e5c;
+      color: #ffffff;
+    }
+  }
 `;
 
 export const Down = styled.div`
@@ -179,5 +210,8 @@ export const Service = styled.div`
     line-height: normal;
     letter-spacing: -1.1px;
     align-self: stretch;
+    white-space: pre-wrap;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
   }
 `;
