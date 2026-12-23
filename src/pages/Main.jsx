@@ -51,7 +51,7 @@ const Main = () => {
           <M.Lion>
             <img
               id="lion"
-              src={`${process.env.PUBLIC_URL}/images/lion.png`}
+              src={`${process.env.PUBLIC_URL}/images/lion.webp`}
               alt="lion"
             />
           </M.Lion>
@@ -86,14 +86,14 @@ const Main = () => {
               <M.P1>
                 <img
                   id="photo1"
-                  src={`${process.env.PUBLIC_URL}/images/photo1.jpg`}
+                  src={`${process.env.PUBLIC_URL}/images/photo1.webp`}
                   alt="photo1"
                 />
               </M.P1>
               <M.P2>
                 <img
                   id="photo2"
-                  src={`${process.env.PUBLIC_URL}/images/photo2.jpg`}
+                  src={`${process.env.PUBLIC_URL}/images/photo2.webp`}
                   alt="photo2"
                 />
               </M.P2>
@@ -124,7 +124,7 @@ const Main = () => {
               <M.ACard key={currentActivity.id}>
                 <M.AImg>
                   <img
-                    src={`${process.env.PUBLIC_URL}/images/act${currentActivity.id}.jpg`}
+                    src={`${process.env.PUBLIC_URL}/images/act${currentActivity.id}.webp`}
                     alt={currentActivity.activityName}
                   />
                 </M.AImg>
@@ -151,21 +151,8 @@ const Main = () => {
               {slideProjects.map((project, index) => (
                 <M.Proj key={`${project.id}-${index}`}>
                   <img
-                    src={`${process.env.PUBLIC_URL}/projects/${project.id}/${project.id}_1.${project.imageFormat || "jpg"}`}
+                    src={`${process.env.PUBLIC_URL}/projects/${project.id}/${project.id}_1.webp`}
                     alt={project.serviceName}
-                    onError={(e) => {
-                      const img = e.currentTarget;
-
-                      if (!img.dataset.fallback) {
-                        img.dataset.fallback = "true";
-
-                        const fallbackFormat = img.src.endsWith(".png")
-                          ? "jpg"
-                          : "png";
-
-                        img.src = `${process.env.PUBLIC_URL}/projects/${project.id}/${project.id}_1.${fallbackFormat}`;
-                      }
-                    }}
                   />
                 </M.Proj>
               ))}

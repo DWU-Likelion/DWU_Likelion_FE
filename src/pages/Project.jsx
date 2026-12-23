@@ -85,18 +85,10 @@ const Project = () => {
               <P.Thumb>
                 <P.Thumb>
                   <img
-                    src={`/projects/${project.id}/${project.id}_1.jpg`}
+                    src={`/projects/${project.id}/${project.id}_1.webp`}
                     alt={`${project.serviceName} 썸네일`}
-                    loading="lazy"
-                    onError={(e) => {
-                      const img = e.currentTarget;
-
-                      if (!img.src.endsWith(".png")) {
-                        img.src = `/projects/${project.id}/${project.id}_1.png`;
-                      } else if (!img.src.endsWith(".jpeg")) {
-                        img.src = `/projects/${project.id}/${project.id}_1.jpeg`;
-                      }
-                    }}
+                    loading="eager"
+                    fetchPriority="high"
                   />
                 </P.Thumb>
               </P.Thumb>

@@ -65,17 +65,8 @@ const Modal = ({ project, projects, onChangeProject, onClose }) => {
           {totalImages > 0 && (
             <img
               key={`${project.id}-${currentImage}`}
-              src={`${publicUrl}/projects/${project.id}/${project.id}_${currentImage}.${imageFormat}`}
+              src={`${publicUrl}/projects/${project.id}/${project.id}_${currentImage}.webp`}
               alt={`${project.serviceName} IR 자료 ${currentImage}페이지`}
-              onError={(e) => {
-                const img = e.currentTarget;
-                const fallbackFormat = imageFormat === "jpg" ? "png" : "jpg";
-
-                if (!img.dataset.fallback) {
-                  img.dataset.fallback = "true";
-                  img.src = `${publicUrl}/projects/${project.id}/${project.id}_${currentImage}.${fallbackFormat}`;
-                }
-              }}
             />
           )}
 
