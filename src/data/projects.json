@@ -256,5 +256,215 @@
     "award": "O",
     "imageCount": 13,
     "imageFormat": "jpg"
+  },
+
+  {
+    "id": 21,
+    "teamName": "큰일이야",
+    "serviceName": "카만리",
+    "members": ["성유진", "이주연", "장수경", "전지은", "최이주"],
+    "generation": 13,
+    "eventName": "아이디어톤",
+    "description": "주변 카페의 실시간 좌석 현황 정보를 제공하여 헛걸음을 줄이고, 카페 내부 정보를 확인할 수 있는 카페 맞춤 추천 서비스",
+    "award": "X",
+    "imageCount": 28
+  },
+  {
+    "id": 22,
+    "teamName": "2팀",
+    "serviceName": "UNIVEARTH(유니버스)",
+    "members": ["김성연", "서예린", "이경은", "이영서", "장수경", "최영"],
+    "generation": 13,
+    "eventName": "여기톤",
+    "description": "대학생들이 캠퍼스 환경을 위해 친환경 활동을 실행할 수 있도록 돕는 서비스",
+    "award": "X",
+    "imageCount": 14
+  },
+  {
+    "id": 23,
+    "teamName": "큰일이야",
+    "serviceName": "팅글",
+    "members": ["이주연", "장수경", "전지은", "최이주"],
+    "generation": 13,
+    "eventName": "토이프로젝트",
+    "description": "팀 프로젝트 팀원 구인 시, 원하는 조건을 갖춘 팀원을 효율적으로 구인할 수 있는 서비스",
+    "award": "X",
+    "imageCount": 15
+  },
+  {
+    "id": 24,
+    "teamName": "큰일이야",
+    "serviceName": "순삭",
+    "members": ["김하희", "이주연", "장수경", "전지은", "최이주"],
+    "generation": 13,
+    "eventName": "중앙해커톤",
+    "description": "혼자 사는 자취생이 식료품 구매부터 요리까지, 음식물을 낭비하지 않고 관리할 수 있도록 도와주는 서비스",
+    "award": "X",
+    "imageCount": 8
+  },
+  {
+    "id": 25,
+    "teamName": "섭섭",
+    "serviceName": "Subsub",
+    "members": ["김다현", "송윤서", "전서빈", "이지우", "이윤진"],
+    "generation": 14,
+    "eventName": "아이디어톤",
+    "description": "구독 서비스별 이용 시간과 활용도를 점수화하여 사용자가 불필요한 구독을 줄이고 효율적으로 관리할 수 있도록 돕는 서비스",
+    "award": "X",
+    "imageCount": 19
+  },
+  {
+    "id": 26,
+    "teamName": "SPOTYU",
+    "serviceName": "SPOTYU",
+    "members": ["김다현", "황세연", "박유빈", "전성환", "하은별"],
+    "generation": 14,
+    "eventName": "연합 프로젝트",
+    "description": "대학생의 학습 목적과 선호 환경에 맞는 공부 공간을 추천하여 효율적인 학습과 성장을 돕는 맞춤형 공간 탐색 서비스",
+    "award": "X",
+    "imageCount": 14
+  },
+  {
+    "id": 27,
+    "teamName": "Haven",
+    "serviceName": "Herizon",
+    "members": ["김다현", "유수현", "이윤서", "하희서", "황선영", "최지우"],
+    "generation": 14,
+    "eventName": "여기톤",
+    "description": "낯선 지역에서도 안심하고 새로운 시작을 준비할 수 있도록 돕는 여성 안심 인프라 정보 제공 서비스",
+    "award": "O",
+    "imageCount": 16
+  },
+  {
+    "id": 28,
+    "teamName": "여우주연상",
+    "serviceName": "KNOQ",
+    "members": ["김다현", "황세연", "이시원", "장현지", "박서연", "송윤서"],
+    "generation": 14,
+    "eventName": "중앙해커톤",
+    "description": "쇼핑 중 자신의 상황에 맞춰 응대의 타이밍과 방식을 선택할 수 있도록 돕는 서비스",
+    "award": "O",
+    "imageCount": 19
+  },
+  {
+    "id": 29,
+    "teamName": "19팀",
+    "serviceName": "여지(女地)",
+    "members": ["이지우", "태소담", "김서윤", "박다인", "채예린", "권정우"],
+    "generation": 14,
+    "eventName": "여기톤",
+    "description": "AI 대화를 통해 여성의 일상 속 숨겨진 역량을 발굴하고, 이를 커리어 자산으로 전환하여 취업 및 사회 진출을 지원하는 서비스, 여지(女地)",
+    "award": "X",
+    "imageCount": 13
+  },
+  {
+    "id": 30,
+    "teamName": "6팀(팔랑귀)",
+    "serviceName": "내일은 부자",
+    "members": ["이지우", "박서연", "이현승", "강민지", "선민제"],
+    "generation": 14,
+    "eventName": "연합 해커톤",
+    "description": "1인 가구와 자취생을 대상으로 절약 미션, 포인트 보상, 방 꾸미기 기능을 통해 건강한 소비 습관 형성을 돕는 게이미피케이션 기반 예산 관리 서비스, 내일은 부자",
+    "award": "X",
+    "imageCount": 15
+  },
+  {
+    "id": 31,
+    "teamName": "UNMUTE",
+    "serviceName": "UNMUTE",
+    "members": ["이시원", "김민경", "성수빈", "전채연", "황세연"],
+    "generation": 14,
+    "eventName": "아이디어톤",
+    "description": "AI 법률 증거 구조화 및 리포트 생성 서비스",
+    "award": "O",
+    "imageCount": 26
+  },
+  {
+    "id": 32,
+    "teamName": "이어드림",
+    "serviceName": "RE:Bridge",
+    "members": ["이시원", "양수빈", "하지민", "공현주", "이가윤"],
+    "generation": 14,
+    "eventName": "여기톤",
+    "description": "경력단절 여성 역량 치환 및 프로젝트 매칭 플랫폼",
+    "award": "X",
+    "imageCount": 14
+  },
+  {
+    "id": 33,
+    "teamName": "TEAM SHRINKWATCH",
+    "serviceName": "SHRINK WATCH",
+    "members": ["이시원", "백승원", "조은서", "문이화", "유시연", "손현우"],
+    "generation": 14,
+    "eventName": "연합 프로젝트",
+    "description": "슈링크플레이션 추적 및 대체 상품 추천 플랫폼",
+    "award": "X",
+    "imageCount": 20
+  },
+  {
+    "id": 34,
+    "teamName": "18팀",
+    "serviceName": "RE:HERE",
+    "members": ["전서빈", "명아령", "박은비", "배서연", "배재경", "정혜원"],
+    "generation": 14,
+    "eventName": "여기톤",
+    "description": "성폭력 생존자의 일상 회복을 위한 맞춤 루틴·연대 활동 플랫폼",
+    "award": "X",
+    "imageCount": 21
+  },
+  {
+    "id": 35,
+    "teamName": "7팀",
+    "serviceName": "리프래빗 (Refrabbit)",
+    "members": ["전서빈", "조아인", "류지현", "우예빈", "장현지"],
+    "generation": 14,
+    "eventName": "연합 프로젝트",
+    "description": "숏폼 과몰입을 겪는 2030 세대를 위한 휴식 유도·디지털 습관 형성 서비스",
+    "award": "X",
+    "imageCount": 21
+  },
+  {
+    "id": 36,
+    "teamName": "1조",
+    "serviceName": "Qnect (큐넥트)",
+    "members": ["송윤서", "최하늘", "최비성", "권효성", "정다연", "박하은"],
+    "generation": 14,
+    "eventName": "연합 프로젝트",
+    "description": "일상에서 쉽게 친구를 기억할 수 있는 퀴즈형 플랫폼",
+    "award": "X",
+    "imageCount": 11
+  },
+  {
+    "id": 37,
+    "teamName": "5조",
+    "serviceName": "일짜곰",
+    "members": ["이윤진", "성수빈", "유수인", "서재민", "성수연"],
+    "generation": 14,
+    "eventName": "연합 프로젝트",
+    "description": "ai기술을 활용해 학생들이 스스로 읽고 싶어지는 새로운 독서 경험을 제공",
+    "award": "X",
+    "imageCount": 20
+  },
+  {
+    "id": 38,
+    "teamName": "잇대입학처",
+    "serviceName": "잇대",
+    "members": ["이윤진", "양이진하", "이현정", "배서연", "정지원", "이석현"],
+    "generation": 14,
+    "eventName": "여기톤",
+    "description": "새로운 시작을 함께하는 배움의 공간. 지금까지 해온 일과 관심사를 돌아보며 전공을 추천받고, 단계별 수업과 자료, 동료의 응원을 통해 배움을 이어갑니다.",
+    "award": "X",
+    "imageCount": 16
+  },
+  {
+    "id": 39,
+    "teamName": "WWW",
+    "serviceName": "WTW",
+    "members": ["이윤진", "임가영", "전서빈", "조연지", "성수빈", "정다연"],
+    "generation": 14,
+    "eventName": "중앙해커톤",
+    "description": "럭셔리 브랜드의 초개인화 쇼핑을 도와주며 특별한 오프라인 경험을 제공하는 서비스",
+    "award": "X",
+    "imageCount": 16
   }
 ]
