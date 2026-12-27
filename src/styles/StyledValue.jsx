@@ -29,22 +29,41 @@ export const Comp = styled.div`
   max-width: 900px;
 `;
 
-/* 카드의 전체 영역 */
+export const Back = styled.div`
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #cd3e5ccc;
+  padding: 12%;
+
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+`;
+
 export const TCard = styled.div`
   width: 300px;
   max-width: 33.333%;
   aspect-ratio: 1 / 1;
 
-  perspective: 1000px;
   cursor: pointer;
-
-  &:hover > div,
-  &:focus-visible > div {
-    transform: rotateY(180deg);
-  }
 
   & + & {
     margin-left: -5px;
+  }
+
+  &:hover ${Back}, &:focus-visible ${Back} {
+    opacity: 1;
   }
 `;
 
@@ -54,12 +73,8 @@ export const CardInner = styled.div`
   width: 100%;
   height: 100%;
 
-  transform-style: preserve-3d;
-  transition: transform 0.6s ease-in-out;
-
-  @media (prefers-reduced-motion: reduce) {
-    transition: none;
-  }
+  border-radius: 50%;
+  overflow: hidden;
 `;
 
 /* 앞면 */
@@ -81,28 +96,7 @@ export const Front = styled.div`
     linear-gradient(#fff, #fff) padding-box,
     linear-gradient(135deg, #cd3e5c, #fcd0dc) border-box;
 
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-`;
-
-/* 뒷면 */
-export const Back = styled.div`
-  position: absolute;
-  inset: 0;
-  box-sizing: border-box;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  border-radius: 50%;
-  background: #cd3e5c;
-  padding: 12%;
-
-  transform: rotateY(180deg);
-
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
+  z-index: 1;
 `;
 
 /* 앞면 제목 */

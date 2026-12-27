@@ -2,7 +2,7 @@ import { styled } from "styled-components";
 
 const MOBILE = "768px";
 
-export const Nav = styled.nav`
+export const Nav = styled.div`
   position: fixed;
   top: 0;
   left: 0;
@@ -21,37 +21,40 @@ export const Nav = styled.nav`
 
   padding: 20px 50px;
 
-  transition: background 0.3s ease;
-
   @media (max-width: ${MOBILE}) {
     height: calc(64px + env(safe-area-inset-top, 0px));
 
     padding: env(safe-area-inset-top, 0px) 23px 0;
 
+    flex-direction: row;
+    align-items: center;
     justify-content: space-between;
 
     background: ${({ $isOpen }) =>
-      $isOpen ? "#ffffff" : "rgba(255, 255, 255, 0.85)"};
+      $isOpen ? "#FFFFFF" : "rgba(255, 255, 255, 0.7)"};
 
     backdrop-filter: ${({ $isOpen }) => ($isOpen ? "none" : "blur(10px)")};
 
     -webkit-backdrop-filter: ${({ $isOpen }) =>
       $isOpen ? "none" : "blur(10px)"};
+
+    z-index: 10001;
+
+    transition: background 0.3s ease;
   }
 `;
 
-export const Home = styled.button`
+export const Home = styled.div`
   display: flex;
   flex-direction: row;
   align-items: center;
 
-  height: 100%;
+  cursor: pointer;
   flex-shrink: 0;
 
-  padding: 0;
-  border: none;
-  background: transparent;
-  cursor: pointer;
+  @media (max-width: ${MOBILE}) {
+    height: 64px;
+  }
 `;
 
 export const Logo = styled.div`
@@ -67,13 +70,12 @@ export const Logo = styled.div`
   img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
   }
 
   @media (max-width: ${MOBILE}) {
     width: 23px;
     height: 23px;
-    margin-right: 4px;
+    margin-right: 5px;
   }
 `;
 
@@ -81,11 +83,9 @@ export const Name = styled.div`
   color: #151515;
   font-family: Pretendard;
   font-size: 30px;
-  font-style: normal;
   font-weight: 800;
   line-height: normal;
   letter-spacing: -0.6px;
-  white-space: nowrap;
 
   @media (max-width: ${MOBILE}) {
     font-size: 14px;
@@ -97,7 +97,6 @@ export const ON = styled.div`
   color: #cd3e5c;
   font-family: "neurimbo Gothic";
   font-size: 25px;
-  font-style: normal;
   font-weight: 400;
   line-height: normal;
   letter-spacing: -1.25px;
@@ -118,9 +117,7 @@ export const ON = styled.div`
 export const IGroup = styled.div`
   display: flex;
   flex-direction: row;
-
   margin-left: 45px;
-
   align-items: center;
   justify-content: center;
 
@@ -129,19 +126,14 @@ export const IGroup = styled.div`
   }
 `;
 
-export const Index = styled.button`
+export const Index = styled.div`
   color: ${({ $isActive }) => ($isActive ? "#CD3E5C" : "#151515")};
-
-  padding: 0;
-  border: none;
-  background: transparent;
 
   cursor: pointer;
   transition: color 0.2s ease;
 
   font-family: "neurimbo Gothic";
   font-size: 25px;
-  font-style: normal;
   font-weight: 400;
   line-height: normal;
   letter-spacing: -0.75px;
@@ -151,65 +143,64 @@ export const Sep = styled.div`
   width: 0.5px;
   height: 15px;
   background: rgba(21, 21, 21, 0.8);
-
   margin-left: 20px;
   margin-right: 20px;
 `;
 
-/* 모바일 햄버거 아이콘 */
+/* 모바일 햄버거 버튼 */
 
 export const Hamburger = styled.button`
   display: none;
 
   @media (max-width: ${MOBILE}) {
-    position: relative;
-
     display: flex;
-    align-items: center;
-    justify-content: center;
 
     width: 44px;
     height: 44px;
 
-    margin-right: -12px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
     padding: 0;
+    margin-right: -10px;
 
     border: none;
     background: transparent;
+
     cursor: pointer;
+    flex-shrink: 0;
 
     -webkit-tap-highlight-color: transparent;
 
     span {
-      position: absolute;
-
-      width: 20px;
-      height: 1.8px;
+      display: block;
+      width: 24px;
+      height: 2px;
 
       border-radius: 2px;
       background: #151515;
 
+      transform-origin: center;
+
       transition:
         transform 0.3s ease,
-        opacity 0.2s ease;
-
-      transform-origin: center;
+        opacity 0.3s ease;
     }
 
     span:nth-child(1) {
       transform: ${({ $isOpen }) =>
-        $isOpen ? "translateY(0) rotate(45deg)" : "translateY(-6px)"};
+        $isOpen ? "translateY(7px) rotate(45deg)" : "none"};
     }
 
     span:nth-child(2) {
       opacity: ${({ $isOpen }) => ($isOpen ? 0 : 1)};
-
-      transform: ${({ $isOpen }) => ($isOpen ? "scaleX(0)" : "scaleX(1)")};
     }
 
     span:nth-child(3) {
       transform: ${({ $isOpen }) =>
-        $isOpen ? "translateY(0) rotate(-45deg)" : "translateY(6px)"};
+        $isOpen ? "translateY(-7px) rotate(-45deg)" : "none"};
     }
   }
 
@@ -220,27 +211,30 @@ export const Hamburger = styled.button`
   }
 `;
 
-/* 모바일 전체 화면 오버레이 */
+/* 모바일 전체 화면 메뉴 */
 
-export const MobileMenu = styled.nav`
+export const MobileMenu = styled.div`
   display: none;
 
   @media (max-width: ${MOBILE}) {
+    display: flex;
+
     position: fixed;
     inset: 0;
-    z-index: 999;
-
-    display: flex;
-    flex-direction: column;
 
     width: 100%;
-    height: 100dvh;
-    box-sizing: border-box;
-
-    padding: calc(110px + env(safe-area-inset-top, 0px)) 23px
-      calc(30px + env(safe-area-inset-bottom, 0px));
 
     background: #ffffff;
+    box-sizing: border-box;
+
+    z-index: 10000;
+
+    padding: calc(104px + env(safe-area-inset-top, 0px)) 23px
+      calc(40px + env(safe-area-inset-bottom, 0px));
+
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
 
     opacity: ${({ $isOpen }) => ($isOpen ? 1 : 0)};
 
@@ -251,9 +245,6 @@ export const MobileMenu = styled.nav`
     transition:
       opacity 0.3s ease,
       visibility 0.3s ease;
-
-    overflow-y: auto;
-    overscroll-behavior: contain;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -261,25 +252,20 @@ export const MobileMenu = styled.nav`
   }
 `;
 
+/* 모바일 메뉴 목록 */
+
 export const MobileIGroup = styled.div`
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 
-  gap: 20px;
+  width: 100%;
+  gap: 40px;
 `;
 
+/* 모바일 메뉴 항목 */
+
 export const MobileIndex = styled.button`
-  display: flex;
-  align-items: center;
-
-  width: 100%;
-  min-height: 45px;
-
-  padding: 0;
-  border: none;
-  background: transparent;
-
   color: ${({ $isActive }) => ($isActive ? "#CD3E5C" : "#151515")};
 
   font-family: "neurimbo Gothic";
@@ -288,7 +274,11 @@ export const MobileIndex = styled.button`
   line-height: normal;
   letter-spacing: -0.3px;
 
-  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 0;
+
+  flex-shrink: 0;
   cursor: pointer;
 
   opacity: ${({ $isOpen }) => ($isOpen ? 1 : 0)};
@@ -297,12 +287,12 @@ export const MobileIndex = styled.button`
     $isOpen ? "translateY(0)" : "translateY(-12px)"};
 
   transition:
-    opacity 0.35s ease,
-    transform 0.35s ease,
+    opacity 0.3s ease,
+    transform 0.3s ease,
     color 0.2s ease;
 
   transition-delay: ${({ $isOpen, $index }) =>
-    $isOpen ? `${80 + $index * 55}ms` : "0ms"};
+    $isOpen ? `${$index * 0.07}s` : "0s"};
 
   -webkit-tap-highlight-color: transparent;
 

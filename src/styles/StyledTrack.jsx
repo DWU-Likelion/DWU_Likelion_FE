@@ -149,7 +149,7 @@ export const TText = styled.div`
   #detail {
     align-self: stretch;
 
-    color: #777;
+    color: #cd3e5c;
     font-family: "SUITE Variable";
     font-size: 18px;
     font-weight: 400;
