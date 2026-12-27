@@ -28,6 +28,21 @@ const Track = ({ title }) => {
     },
   ];
 
+  // PC에서만 hover 효과 적용
+  const handleMouseEnter = (index) => {
+    if (
+      window.matchMedia(
+        "(min-width: 769px) and (hover: hover) and (pointer: fine)",
+      ).matches
+    ) {
+      setActiveIndex(index);
+    }
+  };
+
+  const handleMouseLeave = () => {
+    setActiveIndex(null);
+  };
+
   return (
     <T.Tracks>
       <T.Title>{title}</T.Title>
@@ -37,8 +52,8 @@ const Track = ({ title }) => {
           <T.TCard
             key={track.img}
             $active={activeIndex === index}
-            onMouseEnter={() => setActiveIndex(index)}
-            onMouseLeave={() => setActiveIndex(null)}
+            onMouseEnter={() => handleMouseEnter(index)}
+            onMouseLeave={handleMouseLeave}
           >
             <T.TText $active={activeIndex === index}>
               <div id="title">{track.title}</div>

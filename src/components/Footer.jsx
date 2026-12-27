@@ -10,9 +10,10 @@ const Footer = () => {
             <img
               id="logo"
               src={`${process.env.PUBLIC_URL}/images/Logo.svg`}
-              alt="logo"
+              alt="LIKELION DWU"
             />
           </F.Logo>
+
           <F.Name>LIKELION DWU</F.Name>
           <F.ON>14th</F.ON>
         </F.Symbol>
@@ -31,13 +32,13 @@ const Footer = () => {
           href="https://pf.kakao.com/_dxeRxon"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ cursor: "pointer" }}
+          aria-label="카카오톡 채널 바로가기"
         >
           <F.Kakao>
             <img
               id="kakao"
               src={`${process.env.PUBLIC_URL}/images/kakao.svg`}
-              alt="kakao"
+              alt="카카오톡"
             />
           </F.Kakao>
         </F.FCircle>
@@ -47,13 +48,13 @@ const Footer = () => {
           href="https://www.instagram.com/dongduk_likelion"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ cursor: "pointer" }}
+          aria-label="인스타그램 바로가기"
         >
           <F.Insta>
             <img
               id="insta"
               src={`${process.env.PUBLIC_URL}/images/insta.svg`}
-              alt="insta"
+              alt="인스타그램"
             />
           </F.Insta>
         </F.FCircle>
