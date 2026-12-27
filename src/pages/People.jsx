@@ -110,7 +110,13 @@ const People = () => {
                       </P.Position>
                     </P.Text>
 
-                    <P.Icon></P.Icon>
+                    <P.Icon>
+                      <img
+                        id="lion"
+                        src={`${process.env.PUBLIC_URL}/images/lion3.png`}
+                        alt="lion"
+                      />
+                    </P.Icon>
                   </P.Card>
                 ))}
             </P.Grid>

@@ -1,7 +1,9 @@
-import React from "react";
+import React, { useState } from "react";
 import * as V from "../styles/StyledValue";
 
 const Value = ({ title }) => {
+  const [activeIndex, setActiveIndex] = useState(null);
+
   const values = [
     {
       title: "적극성",
@@ -29,13 +31,24 @@ const Value = ({ title }) => {
     },
   ];
 
+  const handleCardClick = (index) => {
+    setActiveIndex((prev) => (prev === index ? null : index));
+  };
+
   return (
     <V.Container>
       {title && <V.Title>{title}</V.Title>}
 
       <V.Comp>
-        {values.map((value) => (
-          <V.TCard key={value.title} tabIndex={0}>
+        {values.map((value, index) => (
+          <V.TCard
+            key={value.title}
+            type="button"
+            $active={activeIndex === index}
+            onClick={() => handleCardClick(index)}
+            aria-label={value.title}
+            aria-pressed={activeIndex === index}
+          >
             <V.CardInner>
               {/* 카드 앞면 */}
               <V.Front>
