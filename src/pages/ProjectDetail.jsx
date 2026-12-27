@@ -22,6 +22,34 @@ const ProjectDetail = () => {
     window.scrollTo(0, 0);
   }, [id]);
 
+  // 프로젝트 상세페이지 전체 배경을 흰색으로 설정
+  useEffect(() => {
+    const root = document.getElementById("root");
+
+    const prevHtmlBackground = document.documentElement.style.backgroundColor;
+
+    const prevBodyBackground = document.body.style.backgroundColor;
+
+    const prevRootBackground = root?.style.backgroundColor;
+
+    document.documentElement.style.backgroundColor = "#ffffff";
+    document.body.style.backgroundColor = "#ffffff";
+
+    if (root) {
+      root.style.backgroundColor = "#ffffff";
+    }
+
+    return () => {
+      document.documentElement.style.backgroundColor = prevHtmlBackground;
+
+      document.body.style.backgroundColor = prevBodyBackground;
+
+      if (root) {
+        root.style.backgroundColor = prevRootBackground || "";
+      }
+    };
+  }, []);
+
   // 뒤로가기
   const goBack = () => {
     if (location.state?.fromProjectList) {
@@ -135,11 +163,15 @@ const ProjectDetail = () => {
         >
           <D.SlideTrack $index={currentIndex}>
             {images.map((image, index) => (
-              <D.Slide key={image}>
+              <D.Slide
+                key={image}
+                $active={currentIndex === index}
+                aria-hidden={currentIndex !== index}
+              >
                 <img
                   src={image}
                   alt={`${project.serviceName} 이미지 ${index + 1}`}
-                  loading={index === 0 ? "eager" : "lazy"}
+                  loading={index === currentIndex ? "eager" : "lazy"}
                   draggable={false}
                 />
               </D.Slide>

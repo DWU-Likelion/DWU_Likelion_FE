@@ -4,6 +4,7 @@ export const Container = styled.div`
   position: relative;
 
   width: 100%;
+  min-height: 100vh;
   min-height: 100dvh;
 
   margin: 0 auto;
@@ -30,6 +31,7 @@ export const Header = styled.header`
   max-width: 640px;
 
   height: calc(64px + env(safe-area-inset-top, 0px));
+  flex-shrink: 0;
 
   padding: env(safe-area-inset-top, 0px) 24px 0;
 
@@ -95,6 +97,8 @@ export const Body = styled.div`
   width: 100%;
   max-width: 640px;
 
+  flex: 1;
+
   padding: 12px 24px calc(80px + env(safe-area-inset-bottom, 0px));
 
   box-sizing: border-box;
@@ -102,6 +106,8 @@ export const Body = styled.div`
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+
+  background: #ffffff;
 `;
 
 /* =========================
@@ -112,10 +118,12 @@ export const Carousel = styled.div`
   position: relative;
 
   width: 100%;
-  aspect-ratio: 16 / 9;
+  height: auto;
+
+  flex-shrink: 0;
 
   border-radius: 12px;
-  background: #f5f5f5;
+  background: #ffffff;
 
   overflow: hidden;
 
@@ -129,9 +137,10 @@ export const Carousel = styled.div`
 
 export const SlideTrack = styled.div`
   display: flex;
+  align-items: flex-start;
 
   width: 100%;
-  height: 100%;
+  height: auto;
 
   transform: ${({ $index }) => `translateX(-${$index * 100}%)`};
 
@@ -144,17 +153,26 @@ export const SlideTrack = styled.div`
 
 export const Slide = styled.div`
   width: 100%;
-  height: 100%;
+  min-width: 0;
 
   flex: 0 0 100%;
+
+  /* 현재 선택된 이미지의 높이만 반영 */
+  height: ${({ $active }) => ($active ? "auto" : "0px")};
 
   img {
     display: block;
 
+    /* 가로 너비 통일 */
     width: 100%;
-    height: 100%;
 
-    object-fit: cover;
+    /* 이미지 원본 비율에 따라 높이 자동 조절 */
+    height: auto;
+
+    /* 이미지 잘림 방지 */
+    object-fit: contain;
+
+    border-radius: 12px;
 
     user-select: none;
     -webkit-user-drag: none;
@@ -353,7 +371,9 @@ export const DescriptionText = styled.div`
   overflow-wrap: anywhere;
 `;
 
-/* 잘못된 프로젝트 ID */
+/* =========================
+   잘못된 프로젝트 ID
+========================= */
 
 export const Empty = styled.div`
   width: 100%;
