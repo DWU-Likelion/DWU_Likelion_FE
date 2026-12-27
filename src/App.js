@@ -5,6 +5,7 @@ import Main from "./pages/Main";
 import People from "./pages/People";
 import Project from "./pages/Project";
 import Recruit from "./pages/Recruit";
+import ProjectDetail from "./pages/ProjectDetail";
 
 // 페이지 이동 시 스크롤 최상단으로 초기화
 const ScrollToTop = () => {
@@ -27,6 +28,7 @@ function App() {
         <Route path="/people" element={<People />} />
         <Route path="/project" element={<Project />} />
         <Route path="/recruit" element={<Recruit />} />
+        <Route path="/project/:id" element={<ProjectDetail />} />
       </Routes>
 
       <GlobalStyle />

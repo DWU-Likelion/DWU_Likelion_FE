@@ -228,11 +228,12 @@ export const Down = styled.div`
   width: 100%;
   z-index: 3;
 
-  margin-top: ${vw(554)};
+  margin-top: ${vw(630)};
 
   img {
-    width: 70px;
-    height: 70px;
+    width: 50px;
+    height: 50px;
+    aspect-ratio: 1/1;
   }
 
   #detail {

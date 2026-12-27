@@ -20,8 +20,8 @@ const Nav = () => {
   };
 
   const goPage = (path) => {
-    navigate(path);
     setIsOpen(false);
+    navigate(path);
   };
 
   // 페이지 이동 시 메뉴 닫기
@@ -34,6 +34,7 @@ const Nav = () => {
     if (!isOpen) return;
 
     const previousOverflow = document.body.style.overflow;
+
     document.body.style.overflow = "hidden";
 
     return () => {
@@ -41,7 +42,7 @@ const Nav = () => {
     };
   }, [isOpen]);
 
-  // PC 화면으로 전환될 경우 모바일 메뉴 닫기
+  // PC 화면으로 전환되면 모바일 메뉴 닫기
   useEffect(() => {
     const mediaQuery = window.matchMedia("(max-width: 768px)");
 
@@ -133,6 +134,7 @@ const Nav = () => {
               $index={index}
               onClick={() => goPage(menu.path)}
               tabIndex={isOpen ? 0 : -1}
+              type="button"
             >
               {menu.name}
             </N.MobileIndex>
